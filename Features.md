@@ -1,13 +1,61 @@
 # Features
 
-Completion for YUI use : 
+This section shows features of the AlloyUI 2.0.x tern plugin. Here AlloyUI 2.0.x tern plugin is executed inside Eclipse IDE with tern.java but this plugin can be used with Browser, Emcas, Vim, Sublime Text.
+
+## YUI#use
+  
+Here completion for **YUI#use** : 
+
+```javascript
+YUI().us
+```
 
 ![Completion for YUI use](images/CompletionForYUI_use.png)
 
-Completion for Y modules like AceEditor :
+Note that you can use **AUI** too : 
 
-![Completion for Y modules like AceEditor](images/CompletionForY_AcedEditor.png)
+```javascript
+AUI().us
+```
 
-AceEditor extends YUI3 Widget, here you can see readOnly coming from AlloyUI 2.0.x and render method coming from YUI3 :  
+![Completion for AUI use](images/CompletionForAUI_use.png)
 
-![Completion for Y methods of AceEditor](images/CompletionForY_AcedEditorMethods.png)
+
+## YUI Class 
+
+Here completion for YUI Classes like [AceEditor](http://alloyui.com/versions/2.0.x/api/classes/A.AceEditor.html) :
+
+```javascript
+YUI().use("aui-ace-editor", function(Y) {
+	new Y.
+})
+```
+
+![Completion for YUI Class AceEditor](images/CompletionForY_AceEditor.png)
+
+You can notice that YUI completion provides in the second popup documentation and a link to the online documentation.
+ 
+### YUI Methods/Properties Class
+
+[AceEditor](http://alloyui.com/versions/2.0.x/api/classes/A.AceEditor.html) extends YUI3 Widget
+
+In the following sample : 
+
+```javascript
+YUI().use("aui-ace-editor", function(Y) {
+	new Y.AceEditor({
+	  
+	}). // here Ctrl+Space shows render, etc
+```	
+
+You can see : 
+
+ * `readOnly` property coming from AlloyUI 2.0.x.
+ * `render` method coming from YUI3.
+ * `rendered` property coming from YUI3.
+
+![Completion for methods/properties of AceEditor](images/CompletionForY_AceEditorMethods.png)
+
+### YUI Attributes Class
+
+TODO : implement that
