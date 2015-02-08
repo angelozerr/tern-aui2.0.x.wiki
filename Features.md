@@ -42,20 +42,28 @@ You can notice that YUI completion provides in the second popup documentation an
 In the following sample : 
 
 ```javascript
-YUI().use("aui-ace-editor", function(Y) {
-	new Y.AceEditor({
+YUI().use("aui-ace-editor", function(A) {
+	new A.AceEditor({
 	  
-	}). // here Ctrl+Space shows render, etc
+	}). // here Ctrl+Space shows methods/properties like render, etc
 ```	
 
-You can see : 
+You can see for instance : 
 
- * `readOnly` property coming from AlloyUI 2.0.x.
- * `render` method coming from YUI3.
- * `rendered` property coming from YUI3.
+ * `getSelection` method coming from AlloyUI 2.0.x.
+ * `getSkinName` method coming from YUI3.
 
 ![Completion for methods/properties of AceEditor](images/CompletionForY_AceEditorMethods.png)
 
 ### YUI Attributes Class
 
-TODO : implement that
+In the following sample : 
+
+```javascript
+YUI().use("aui-ace-editor", function(A) {
+	new A.AceEditor({
+	  // here Ctrl+Space shows attributes like useSoftTabs, etc
+	})
+```	
+
+![Completion for attributes of AceEditor](images/CompletionForY_AceEditorAttributes.png)
