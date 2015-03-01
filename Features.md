@@ -66,4 +66,9 @@ YUI().use("aui-ace-editor", function(A) {
 	})
 ```	
 
+You can see for instance : 
+
+ * `highlightActiveLine` property coming from AlloyUI 2.0.x.
+ * `boudingBox` method coming from YUI3.
+ 
 ![Completion for attributes of AceEditor](images/CompletionForY_AceEditorAttributes.png)
