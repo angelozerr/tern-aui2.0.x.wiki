@@ -72,3 +72,11 @@ You can see for instance :
  * `boudingBox` method coming from YUI3.
  
 ![Completion for attributes of AceEditor](images/CompletionForY_AceEditorAttributes.png)
+
+## YUI Node
+
+### Event
+
+You can benefit with Event completion for parameter of function which are an event callback: 
+
+![Completion for Function Event](images/CompletionForY_NodeFnEvent.png)
