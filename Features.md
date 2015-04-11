@@ -20,7 +20,6 @@ AUI().us
 
 ![Completion for AUI use](images/CompletionForAUI_use.png)
 
-
 ## YUI Class 
 
 Here completion for YUI Classes like [AceEditor](http://alloyui.com/versions/2.0.x/api/classes/A.AceEditor.html) :
@@ -72,6 +71,17 @@ You can see for instance :
  * `boudingBox` method coming from YUI3.
  
 ![Completion for attributes of AceEditor](images/CompletionForY_AceEditorAttributes.png)
+
+### YUI use module
+
+Completion for available modules : 
+
+![Completion for use](images/CompletionForYUseModules.png)
+
+You can validate module with tern-lint : 
+
+![Completion for use validation](images/CompletionForYUseModulesValidation.png)
+
 
 ## YUI Node
 
