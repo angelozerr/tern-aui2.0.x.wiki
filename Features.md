@@ -80,7 +80,7 @@ Completion for available modules :
 
 You can validate module with tern-lint : 
 
-![Completion for use validation](images/CompletionForYUseModulesValidation.png)
+![Completion for use validation](images/ValidationForYUseModules.png)
 
 
 ## YUI Node
