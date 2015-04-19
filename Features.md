@@ -76,12 +76,6 @@ You can see for instance :
 
 YUI and AlloyUI tern plugins supports now completion and validation for both **modules** (eg : `aui-tree`) and **submodules** (eg : `aui-tree-data`) : 
 
- * Completion for available modules : 
-
-![Completion for use](images/CompletionForYUseModules.png)
-
- * Completion for available submodules : 
-
 ![YUI submodules completion](images/EclipseIDE_YUICompletionForYUseSubModules.png)
 
 You can validate module with tern-lint : 
