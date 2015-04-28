@@ -72,6 +72,13 @@ You can see for instance :
  
 ![Completion for attributes of AceEditor](images/CompletionForY_AceEditorAttributes.png)
 
+### YUI Class extension & mix
+
+[Anim](http://yuilibrary.com/yui/docs/api/classes/Anim.html) class extends [Base](http://yuilibrary.com/yui/docs/api/classes/Base.html) which provides none methods/properties but which **uses** several classes like [BaseCore](http://yuilibrary.com/yui/docs/api/classes/BaseCore.html), [AttributeCore](http://yuilibrary.com/yui/docs/api/classes/AttributeCore.html). The tern plugin is able to mix 
+BaseCore, AttributeCore methods/properties in Base to provide for instance [addAttr](http://yuilibrary.com/yui/docs/api/classes/AttributeCore.html#method_addAttr):
+
+![AlloyUI Anim & Mix](images/EclipseIDE_AlloyUIAnimClassWithMix.png)
+
 ### YUI use module
 
 YUI and AlloyUI tern plugins supports now completion and validation for both **modules** (eg : `aui-tree`) and **submodules** (eg : `aui-tree-data`) : 
@@ -89,3 +96,10 @@ You can validate module with tern-lint :
 You can benefit with Event completion for parameter of function which are an event callback: 
 
 ![Completion for Function Event](images/CompletionForY_NodeFnEvent.png)
+
+### Augments
+
+AlloyUI [A.Node](http://alloyui.com/api/classes/A.Node.html) augments the [YUI3 Node](http://alloyui.com/api/classes/Node.html) with more util methods. The tern plugin is able to mix YUI3 node with AlloyUI A.Node to provide for instance [ancestorsByClassName](http://alloyui.com/api/classes/A.Node.html#method_ancestorsByClassName):
+
+![AlloyUI augments node](images/EclipseIDE_AlloyUIAugmentsNode.png)
+
