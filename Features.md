@@ -103,3 +103,18 @@ AlloyUI [A.Node](http://alloyui.com/api/classes/A.Node.html) augments the [YUI3 
 
 ![AlloyUI augments node](images/EclipseIDE_AlloyUIAugmentsNode.png)
 
+## YUI Config
+
+Completion for Object literal for YUI config is available.
+
+### Instance Config
+
+[YUI instance config](http://yuilibrary.com/yui/docs/yui/index.html#instance-config) is supported : 
+
+![Completion for Function Event](images/EclipseIDE_YUIInstanceConfig.png)
+
+### YUI.GlobalConfig
+
+[YUI global config](http://yuilibrary.com/yui/docs/yui/index.html#yuiglobalconfig) is supported : 
+
+![Completion for Function Event](images/EclipseIDE_YUIGlobalConfig.png)
